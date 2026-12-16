@@ -1,2 +1,1 @@
-# Program-codes
-Learning new languages.
+# Learning new languages.
